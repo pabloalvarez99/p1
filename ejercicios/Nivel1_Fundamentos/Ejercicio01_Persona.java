@@ -48,14 +48,29 @@ public class Ejercicio01_Persona {
 // TODO: Crear clase Persona aquí debajo
 class Persona {
     // TODO: atributos privados
-
+    private String rut;
+    private String nombre;
+    private int edad;
     // TODO: constructor
-
+    public Persona(String rut, String nombre, int edad){
+        this.rut = rut;
+        this. nombre = nombre;
+        this.edad = edad;
+    }
     // TODO: getters
-
+    public String getRut(){return rut;}
+    public String getNombre(){return nombre;}
+    public int getEdad(){return edad;}
     // TODO: setters (solo nombre y edad)
-
+    public setNombre(String nombre){this.nombre=nombre;}
+    public setEdad(String edad){this.edad=edad;}
     // TODO: esMayorEdad()
-
+    public boolean esMayorEdad() {
+        if (edad>=18) {
+            return true;
+        }
+        return false;
+    }
     // TODO: toString()
+    public String toString()
 }

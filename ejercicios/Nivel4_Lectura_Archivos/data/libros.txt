@@ -1,0 +1,5 @@
+L001;Ficciones;A01
+L002;Rayuela;A02
+L003;Casa Espiritus;A03
+L004;Detectives Salvajes;A04
+L005;Aleph;A01

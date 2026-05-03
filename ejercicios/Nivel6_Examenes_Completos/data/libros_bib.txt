@@ -1,0 +1,5 @@
+L001;Cien Anios;Garcia Marquez;NOVELA
+L002;Rayuela;Cortazar;NOVELA
+L003;Algoritmos;Cormen;TECNICO
+L004;POO Java;Bloch;TECNICO
+L005;Atlas Mundo;Varios;REFERENCIA

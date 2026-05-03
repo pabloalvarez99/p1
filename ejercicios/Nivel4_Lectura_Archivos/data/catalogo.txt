@@ -1,0 +1,13 @@
+3
+Electronica
+2
+EL001;Notebook;850000
+EL002;Mouse;15000
+Hogar
+3
+HG001;Lampara;25000
+HG002;Mesa;120000
+HG003;Sofa;380000
+Libros
+1
+LB001;POO Java;35000

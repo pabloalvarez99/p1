@@ -1,0 +1,4 @@
+R01;Selva;3
+R02;Pradera;5
+R03;Granja;6
+R04;Aviario;4

@@ -1,0 +1,4 @@
+S001;Ana Pino;2025-03-01
+S002;Luis Soto;2024-07-15
+S003;Marta Vega;2026-01-10
+S004;Pedro Ruiz;2023-11-22
