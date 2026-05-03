@@ -1,0 +1,7 @@
+CARTA;C001;Pikachu;2018;15000;Pokemon;5
+COMIC;CM001;Batman Anio 1;1990;30000;DC;1
+CARTA;C002;Carta Debil;2020;500;Magic;1
+COMIC;CM002;Comic Nuevo;2018;10000;Marvel;12
+CARTA;C003;Dragon Rojo;2015;25000;YuGiOh;4
+COMIC;CM003;Spider-Man Clasico;2005;18000;Marvel;45
+CARTA;C001;Pikachu Duplicado;2018;9999;Pokemon;5

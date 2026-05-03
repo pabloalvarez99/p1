@@ -1,0 +1,6 @@
+Terreno 1,0,1,Carne,10000,4000,2
+Casa 1,Precaria
+Casa 2,Normal
+Terreno 2,0,-1,Maiz,3000,12000,2
+Casa 1,Normal
+Casa 2,Precaria

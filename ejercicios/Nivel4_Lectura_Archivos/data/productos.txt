@@ -1,0 +1,4 @@
+P001;Manzana;500;100
+P002;Pera;700;50
+P003;Platano;300;200
+P004;Naranja;450;80
