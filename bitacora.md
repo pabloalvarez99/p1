@@ -40,3 +40,4 @@
 - Lección: `Scanner.nextLine()` lanza `NoSuchElementException` cuando se acaba stdin en pruebas con pipe → no romper código, es prueba mal armada.
 - Lección: encoding consola Windows muestra `Montaña` como `Monta�a` en stdout, pero `equals` interno funciona porque ambos lados leen del mismo encoding del archivo.
 - Pendiente: Modelo de Dominio + Diagrama de Clases en PDF en raíz del repo (entregable de pauta, fuera de scope de código).
+- Commit: `51b8c5c` — pushed a `origin/master`.
