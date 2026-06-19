@@ -54,3 +54,22 @@
   - `Nivel8_Patrones/` — README (13 enunciados) + 4 resueltos: `50_Singleton_Banco`, `51_Factory_Cuentas`, `52_Strategy_Despacho`, `53_Visitor_Cuentas`.
 - Verificado: `javac` (JDK 21) compila los 5; salida de cada uno coincide con "salida esperada" del header. Visitor: 900/1700/3500, total 6100.
 - Pendiente (rollout en `tasks/todo.md`): más variantes por patrón (Logger, Figuras, Orden), `Nivel9_Integracion` (Factory+Strategy+Visitor por capas), `error-log.md`, anclar fechas reales de prueba.
+
+## 2026-06-19 — Cierre sesión (consolidación, 2ª pasada)
+
+Sesión autónoma "non-stop". Entregado kit de aprendizaje completo + banco verificado. **25 ejercicios .java nuevos compilan y corren (JDK 21), salida verificada contra header.**
+
+Inventario final:
+- `aprendizaje/`: `README` (índice), `blueprint-90dias`, `calendario` (D1-30 detallado), `diagnostico`, `patrones-guia`, `flashcards` (SRS), `error-log`, `mocks/{mock-prueba1, mock-prueba2}`.
+- `ejercicios/Nivel0_OOP_Basico/`: README + 5 demos resueltos (clase, encapsulación, static, herencia, polimorfismo).
+- `ejercicios/Nivel7_Interfaces_Arquitectura/`: README + 49,59,60,61 (ISistema/Impl, IRepositorio, IPila, ICola).
+- `ejercicios/Nivel8_Patrones/`: README + 50-58, 64-67 (13: Singleton/Factory/Strategy/Visitor en varios dominios).
+- `ejercicios/Nivel9_Integracion/`: README + 62 (banco), 63 (misiones), 68 (zoo) + `data/{cuentas,misiones,zoo}.txt`.
+
+Commits (origin/master, pushed): `72fcf19` (blueprint+N7/8) · `c2ea5b1` (N8 54-58) · `b9c7986` (N7 59-61) · `ced5656` (N9 62-63) · `c321d64` (docs guía/error-log/diagnóstico) · `57d7ee9` (N8 64-67) · `c1756ae` (mocks) · `214dce6` (N9 68 zoo) · `d76c852` (calendario+índice) · `cd2ab14` (Nivel0).
+
+Verificación: cada nivel compila con `javac *.java` sin colisiones de clases (nombres únicos por carpeta). Idioma de patrones validado contra `Claptzzz/Ayudantias-POO` (Factory switch-expr + default throw, Visitor aceptar/visitar double dispatch, Strategy + Selector, capas dominio/logica).
+
+Lección: en banco de un archivo por ejercicio, los nombres de clases helper deben ser únicos en toda la carpeta o `javac *.java` falla con `duplicate class`. Convención adoptada: sufijos (V) o dominios distintos.
+
+Pendiente real: usuario debe dar fechas reales de Prueba 1/2 → re-anclar `calendario.md` y fases del blueprint.
