@@ -1,0 +1,42 @@
+# Nivel 9 — Integración (Prueba 2 real)
+
+Sistemas completos por capas que **combinan patrones** + lectura de archivo, como la Segunda Prueba real (ref: `Claptzzz/Ayudantias-POO`, Ayudantías 09 y 11).
+
+## Resueltos (referencia, compilan + corren)
+
+| Archivo | Patrones combinados | Lee |
+|---|---|---|
+| `Ejercicio62_Banco_Factory_Visitor.java` | Factory + Visitor + ISistema/Impl | `data/cuentas.txt` |
+| `Ejercicio63_Misiones_Strategy_Visitor.java` | Factory + Strategy + Visitor | `data/misiones.txt` |
+
+Cada uno demuestra:
+- **Factory** crea entidades por `tipo` desde cada línea del archivo.
+- **Visitor** agrega operaciones (comisión / estadísticas) sin tocar las clases ni `instanceof`.
+- **Strategy** (misiones) elige el algoritmo de planificación por reglas (`EstrategiaSelector`).
+- **ISistema/Impl** + capas: el `main` orquesta contra contratos, no contra impls.
+
+## Cómo se separa en la prueba real (paquetes)
+
+```
+logica/    -> ISistemaBanco, VisitorCuenta, EstrategiaPlanificacion, App(main)
+dominio/   -> Cuenta + subtipos, CuentaFactory, *Visitor, Estrategia*, *Selector
+data/      -> cuentas.txt, misiones.txt
+```
+En el banco van en UN archivo para compilar/correr directo.
+
+## Enunciados para construir tú
+
+1. Agrega un `TopSaldoVisitor` que encuentre el titular con mayor saldo (sin `instanceof`).
+2. Agrega tipo `CuentaPremium` (Factory + visitar nuevo) — observa qué archivos tocas (costo del Visitor al crecer la jerarquía).
+3. Misiones: agrega `EstrategiaPorTiempo` real con cálculo y un `ReporteMisionVisitor`.
+4. Banco: persiste el reporte a `salida.txt` con `BufferedWriter`.
+5. Sistema de torneo: `EquipoFactory` + `EstadisticasVisitor` + tabla por selección directa (combina con Nivel6).
+
+## Compilar / correr
+
+```bash
+cd ejercicios/Nivel9_Integracion
+javac Ejercicio62_Banco_Factory_Visitor.java && java Ejercicio62_Banco_Factory_Visitor
+javac Ejercicio63_Misiones_Strategy_Visitor.java && java Ejercicio63_Misiones_Strategy_Visitor
+# o con ruta explícita:  java Ejercicio62_Banco_Factory_Visitor data/cuentas.txt
+```

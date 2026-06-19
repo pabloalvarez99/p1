@@ -1,0 +1,4 @@
+ahorro;Ana;1000
+corriente;Beto;2000
+empresarial;ACME;5000
+ahorro;Dora;1500

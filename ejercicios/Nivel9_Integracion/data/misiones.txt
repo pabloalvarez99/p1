@@ -1,0 +1,3 @@
+exploracion;Marte;120;30000;ALTO
+investigacion;Europa;80;60000;MEDIO
+colonizacion;Luna;200;40000;BAJO
