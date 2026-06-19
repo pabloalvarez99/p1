@@ -8,9 +8,10 @@ Kit completo, neuro-optimizado (active recall · spaced repetition · interleavi
 2. **`diagnostico.md`** — autotest en frío (Día 1) → te dice en qué fase empezar.
 3. **`calendario.md`** — plan día a día (D1–30 detallado, D31–90 por fase). Tu lista de ejecución.
 4. **`patrones-guia.md`** — cheat-sheet de Singleton/Factory/Strategy/Visitor en el idioma del curso. Para Feynman + recall.
-5. **`flashcards.md`** — mazo SRS (intervalos 1·3·7·16·35). Repaso diario.
-6. **`error-log.md`** — cada bug → causa raíz + flashcard.
-7. **`mocks/`** — exámenes simulados cronometrados (`mock-prueba1.md`, `mock-prueba2.md`) con rúbrica.
+5. **`teoria.md`** — banco Q&A conceptual (OOP, SOLID, patrones) para las secciones de teoría.
+6. **`flashcards.md`** — mazo SRS (intervalos 1·3·7·16·35). Repaso diario.
+7. **`error-log.md`** — cada bug → causa raíz + flashcard.
+8. **`mocks/`** — exámenes simulados cronometrados (`mock-prueba1.md`, `mock-prueba2.md`) con rúbrica.
 
 ## Banco de ejercicios (en `../ejercicios/`)
 
