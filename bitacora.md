@@ -73,3 +73,12 @@ Verificación: cada nivel compila con `javac *.java` sin colisiones de clases (n
 Lección: en banco de un archivo por ejercicio, los nombres de clases helper deben ser únicos en toda la carpeta o `javac *.java` falla con `duplicate class`. Convención adoptada: sufijos (V) o dominios distintos.
 
 Pendiente real: usuario debe dar fechas reales de Prueba 1/2 → re-anclar `calendario.md` y fases del blueprint.
+
+## 2026-06-19 — PIVOTE: prueba LUNES 22 (modo cram)
+
+- Dato nuevo: la prueba es el **lunes 2026-06-22** (hoy viernes). Plan 90 días → segundo plano. Foco: APROBAR.
+- Asunción: Prueba 2 (patrones), por el énfasis del alumno en Singleton/Factory/Strategy/Visitor.
+- Creado kit cram (`aprendizaje/`): `cram-fin-de-semana.md` (plan hora a hora vie→lun), `plantilla-prueba2.md` (esqueleto memorizable), `chuleta-mental.md` (7 fragmentos cold), `drills-cronometrados.md` (tracker). README del kit con banner PRUEBA LUNES al tope.
+- Banco P2 ampliado a **7 sistemas resueltos** en `Nivel9_Integracion`: 62 banco, 63 misiones, 68 zoo, 72 plantilla mínima, 73 universidad, 74 tienda, 75 inventario-con-menú. Todos compilan/corren, salida verificada. 75 probado con stdin piped (guarda `hasNextLine`).
+- Commits pushed esta tanda: `46f4a5f` (cram kit), `127b221` (73,74), `d37e315` (75).
+- Estrategia del alumno: estudiar 62/63/68 → reescribir en frío → sentar `mocks/mock-prueba2.md` y `mock-prueba2-rpg.md` → memorizar esqueleto (`plantilla-prueba2`) → dormir bien domingo.
