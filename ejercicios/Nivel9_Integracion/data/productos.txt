@@ -1,0 +1,4 @@
+comida;Pan;1000
+ropa;Polera;15000
+electronica;Audifonos;30000
+comida;Leche;1200

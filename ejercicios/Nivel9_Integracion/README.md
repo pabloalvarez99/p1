@@ -10,6 +10,8 @@ Sistemas completos por capas que **combinan patrones** + lectura de archivo, com
 | `Ejercicio63_Misiones_Strategy_Visitor.java` | Factory + Strategy + Visitor | `data/misiones.txt` |
 | `Ejercicio68_Zoo_Factory_Strategy_Visitor.java` | Factory + Strategy + Visitor | `data/zoo.txt` |
 | `Ejercicio72_Plantilla_Minima.java` | Factory + Visitor + ISistema (esqueleto mínimo a memorizar) | `data/items.txt` |
+| `Ejercicio73_Universidad_Factory_Visitor.java` | Factory + Visitor + ISistema (reporte con estado + promedio) | `data/alumnos.txt` |
+| `Ejercicio74_Tienda_Factory_Strategy_Visitor.java` | Factory + Strategy + Visitor (descuento por categoría) | `data/productos.txt` |
 
 Cada uno demuestra:
 - **Factory** crea entidades por `tipo` desde cada línea del archivo.

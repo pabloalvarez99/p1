@@ -1,0 +1,4 @@
+pregrado;Ana;5.5
+postgrado;Beto;6.2
+intercambio;Cata;4.8
+pregrado;Dani;3.5
