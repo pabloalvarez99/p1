@@ -1,0 +1,4 @@
+perro;Toby;3
+gato;Michi;2
+conejo;Bunny;1
+perro;Rex;5

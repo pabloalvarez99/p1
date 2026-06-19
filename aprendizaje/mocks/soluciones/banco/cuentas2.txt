@@ -1,0 +1,4 @@
+ahorro;Ana;1000
+corriente;Beto;2000
+bloqueada;Cata;5000
+ahorro;Dani;3000

@@ -34,21 +34,41 @@ perro;Rex;5
 - `costoMensual()` polimórfico (cada subclase sabe el suyo). **Nada de `instanceof`.**
 - Validar capacidad al agregar.
 
-## Salida esperada (opciones 1 → 2 → 3 perro → 0)
+## Salida esperada (entrada: 1, 2, 3, perro, 0)
+
+> El menú se reimprime cada vuelta (así sale con `stdin` por pipe). Solución de referencia: `soluciones/refugio/`.
 
 ```
-1. Listar  2. Costo total  3. Contar por tipo  4. Agregar  0. Salir
-> 1
+--- Refugio ---
+1. Listar
+2. Costo total
+3. Contar por tipo
+4. Agregar
+0. Salir
 Perro Toby (3) - Guau
 Gato Michi (2) - Miau
 Conejo Bunny (1) - Toc
 Perro Rex (5) - Guau
-> 2
+--- Refugio ---
+1. Listar
+2. Costo total
+3. Contar por tipo
+4. Agregar
+0. Salir
 Costo mensual total: $47000
-> 3
-Tipo: perro
+--- Refugio ---
+1. Listar
+2. Costo total
+3. Contar por tipo
+4. Agregar
+0. Salir
 Cantidad: 2
-> 0
+--- Refugio ---
+1. Listar
+2. Costo total
+3. Contar por tipo
+4. Agregar
+0. Salir
 Chao
 ```
 

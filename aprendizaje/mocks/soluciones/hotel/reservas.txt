@@ -1,0 +1,4 @@
+simple;101;1;5
+doble;102;3;7
+simple;101;4;6
+suite;201;1;10
