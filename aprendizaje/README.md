@@ -1,0 +1,39 @@
+# aprendizaje/ — Sistema 90 días para top 1% en POO + Patrones
+
+Kit completo, neuro-optimizado (active recall · spaced repetition · interleaving · Feynman). Objetivo: **aprobar Prueba 1 + Prueba 2 a nivel top 1% en 90 días** (6+ h/día, desde OOP básico).
+
+## Empieza aquí (orden)
+
+1. **`blueprint-90dias.md`** — el sistema: motor diario de 6 h, 4 pilares, 5 fases con gates, rúbrica top-1%, reglas no negociables. **Léelo primero.**
+2. **`diagnostico.md`** — autotest en frío (Día 1) → te dice en qué fase empezar.
+3. **`calendario.md`** — plan día a día (D1–30 detallado, D31–90 por fase). Tu lista de ejecución.
+4. **`patrones-guia.md`** — cheat-sheet de Singleton/Factory/Strategy/Visitor en el idioma del curso. Para Feynman + recall.
+5. **`flashcards.md`** — mazo SRS (intervalos 1·3·7·16·35). Repaso diario.
+6. **`error-log.md`** — cada bug → causa raíz + flashcard.
+7. **`mocks/`** — exámenes simulados cronometrados (`mock-prueba1.md`, `mock-prueba2.md`) con rúbrica.
+
+## Banco de ejercicios (en `../ejercicios/`)
+
+| Nivel | Tema | Estado |
+|---|---|---|
+| `Nivel1–6` | Prueba 1: fundamentos → herencia → composición → archivos → menús → exámenes | enunciados (resuélvelos tú) |
+| `Nivel7_Interfaces_Arquitectura` | interfaces, `ISistema`/`Impl`, estructuras sobre arreglo fijo | 4 resueltos + 10 enunciados |
+| `Nivel8_Patrones` | Singleton · Factory · Strategy · Visitor (varios dominios) | 13 resueltos + 24 enunciados |
+| `Nivel9_Integracion` | Prueba 2 real: patrones combinados + lectura de archivo, por capas | 3 resueltos (banco, misiones, zoo) |
+
+Los **resueltos** compilan y corren (JDK 21), salida verificada contra el header. Idioma verificado vs `Claptzzz/Ayudantias-POO`.
+
+## El bucle diario (resumen)
+
+```
+R recall en blanco (25) → A construir nuevo (80) → B exam-sim (90)
+→ C drills interleaved (75) → D crear + Feynman (60) → E consolidar/SRS (30)
+```
+
+## Regla madre
+
+≥80% del tiempo ACTIVO (construir/recuperar/enseñar). Compila + corre + compara CADA ejercicio. Cada bug → flashcard. Dormir 7–8 h. **No avanzar sin pasar el gate de la fase.**
+
+## Próximo paso real
+
+Dame las **fechas reales** de tu Prueba 1 y Prueba 2 → re-alineo `calendario.md` y las fases del blueprint a esas fechas.
