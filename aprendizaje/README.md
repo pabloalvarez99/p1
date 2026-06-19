@@ -7,6 +7,7 @@ Modo emergencia, fin de semana. Lee en este orden:
 2. **`plantilla-prueba2.md`** + **`ejercicios/Nivel9_Integracion/Ejercicio72_Plantilla_Minima.java`** — el esqueleto que memorizas.
 3. **`chuleta-mental.md`** — lo que llevas en la cabeza a la prueba.
 4. Drills: estudia `Nivel9/Ejercicio62,63,68` → reescríbelos en frío → sienta `mocks/mock-prueba2.md` y `mock-prueba2-rpg.md`. Registra en `drills-cronometrados.md`.
+5. **`twists-prueba2.md`** — las 12 variaciones típicas (filtro, top-N, validación, menú, join…) y cómo resolver cada una en el esqueleto.
 
 **Dormir 8 h el domingo.** El plan 90 días (abajo) es para DESPUÉS de esta prueba.
 
