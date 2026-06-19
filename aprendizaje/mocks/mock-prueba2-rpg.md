@@ -45,6 +45,7 @@ Vida total: 410
 Danio Aldric (cuerpo): 50
 Danio Lyra (magico): 60
 Danio Finn (distancia): 35
+Danio Bjorn (cuerpo): 50
 ```
 
 (Cuerpo 5*10=50; Mágico 5*8+20=60; Distancia 5*7=35; vida 120+70+90+130=410)

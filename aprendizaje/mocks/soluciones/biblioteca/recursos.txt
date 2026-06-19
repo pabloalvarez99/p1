@@ -1,0 +1,4 @@
+libro;Cien Anos de Soledad
+revista;National Geographic
+audiolibro;El Principito
+libro;Rayuela

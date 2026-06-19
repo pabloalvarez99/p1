@@ -1,0 +1,4 @@
+entrada;Empanada;3000
+fondo;Lomo;12000
+postre;Helado;4000
+fondo;Pasta;9000

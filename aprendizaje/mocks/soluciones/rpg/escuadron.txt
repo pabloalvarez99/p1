@@ -1,0 +1,4 @@
+guerrero;Aldric;120
+mago;Lyra;70
+arquero;Finn;90
+guerrero;Bjorn;130
