@@ -82,3 +82,13 @@ Pendiente real: usuario debe dar fechas reales de Prueba 1/2 → re-anclar `cale
 - Banco P2 ampliado a **7 sistemas resueltos** en `Nivel9_Integracion`: 62 banco, 63 misiones, 68 zoo, 72 plantilla mínima, 73 universidad, 74 tienda, 75 inventario-con-menú. Todos compilan/corren, salida verificada. 75 probado con stdin piped (guarda `hasNextLine`).
 - Commits pushed esta tanda: `46f4a5f` (cram kit), `127b221` (73,74), `d37e315` (75).
 - Estrategia del alumno: estudiar 62/63/68 → reescribir en frío → sentar `mocks/mock-prueba2.md` y `mock-prueba2-rpg.md` → memorizar esqueleto (`plantilla-prueba2`) → dormir bien domingo.
+
+## 2026-06-19 — Banco saturado (cierre tanda cram)
+
+- **41 `.java` nuevos** verificados (compilan/corren JDK 21, salida exacta): Nivel0 (5), Nivel7 (4), Nivel8 (16), Nivel9 (16).
+- **Nivel9 = 16 sistemas Prueba-2** cubriendo todo combo de patrones + los 12 twists de `aprendizaje/twists-prueba2.md` en forma resuelta:
+  - 62 banco · 63 misiones · 68 zoo · 72 plantilla mínima · 73 universidad · 74 tienda · 75 inventario-menú · 76 hospital · 77 streaming · 78 flota · 79 torneo(ranking) · 80 concierto · 81 cursos(join 2 archivos) · 82 banco(singleton) · 83 RRHH(sentinel) · 84 ventas(escribir archivo).
+- **9 mocks + índice** en `aprendizaje/mocks/` (P1 + 8 P2, dos con twist: banco-b "tipo no participa", hotel "overlap").
+- Twists cubiertos 12/12: tipo-no-participa, filtro, top-N/ranking, validación/overlap, join, strategy-por-reglas, visitor-muta-vs-lee, menú, sentinel, singleton-sistema, escribir-archivo, dos-archivos.
+- Convención banco: 1 archivo por ejercicio, nombres de clase únicos por carpeta (sufijos/dominios distintos) → `javac *.java` por nivel sin `duplicate class`.
+- 26 commits en la sesión, todos pushed a `origin/master`. Banco saturado: nuevos sistemas repetirían formas ya cubiertas con otro dominio.
