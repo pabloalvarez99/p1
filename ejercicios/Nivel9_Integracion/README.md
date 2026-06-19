@@ -18,6 +18,8 @@ Sistemas completos por capas que **combinan patrones** + lectura de archivo, com
 | `Ejercicio78_Flota_Factory_Visitor.java` | Factory + Visitor (capacidad + consumo promedio) | `data/flota.txt` |
 | `Ejercicio79_Torneo_Tabla_Ranking.java` | **tabla/ranking por selección** (sin sort, sin loop anidado) | `data/equipos_liga.txt` |
 | `Ejercicio80_Concierto_Factory_Strategy_Visitor.java` | Factory + Strategy + Visitor (aforo + recaudación) | `data/entradas.txt` |
+| `Ejercicio81_Cursos_Join_DosArchivos.java` | **join de 2 archivos** + validación de cupo | `data/cursos.txt` + `inscripciones.txt` |
+| `Ejercicio82_Banco_Singleton_Factory.java` | **Singleton como sistema** + Factory + polimorfismo | `data/movimientos.txt` |
 
 Cada uno demuestra:
 - **Factory** crea entidades por `tipo` desde cada línea del archivo.

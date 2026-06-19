@@ -1,0 +1,4 @@
+deposito;1000
+retiro;300
+deposito;500
+retiro;200
