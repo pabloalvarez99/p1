@@ -29,3 +29,7 @@ hs_err_pid*
 # Temp
 *.tmp
 *.swp
+
+# Salida generada por ejercicios (write-to-file)
+salida.txt
+**/salida.txt

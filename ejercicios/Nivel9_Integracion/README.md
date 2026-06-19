@@ -21,6 +21,7 @@ Sistemas completos por capas que **combinan patrones** + lectura de archivo, com
 | `Ejercicio81_Cursos_Join_DosArchivos.java` | **join de 2 archivos** + validación de cupo | `data/cursos.txt` + `inscripciones.txt` |
 | `Ejercicio82_Banco_Singleton_Factory.java` | **Singleton como sistema** + Factory + polimorfismo | `data/movimientos.txt` |
 | `Ejercicio83_RRHH_Sentinel_Opcional.java` | Factory + Visitor + **campo opcional con sentinel `-`** | `data/empleados_rrhh.txt` |
+| `Ejercicio84_Ventas_EscribirArchivo.java` | **escribir a archivo** (BufferedWriter) + leer de vuelta | `data/ventas.txt` → `salida.txt` |
 
 Cada uno demuestra:
 - **Factory** crea entidades por `tipo` desde cada línea del archivo.
