@@ -17,6 +17,15 @@ Singleton · Factory · Strategy · Visitor — en el **idioma exacto del curso*
 | `Ejercicio51_Factory_Cuentas.java` | Factory | `switch` expr, crear por String, `default throw`, parseo de línea |
 | `Ejercicio52_Strategy_Despacho.java` | Strategy | algoritmos intercambiables, `Selector`, inyección de comportamiento |
 | `Ejercicio53_Visitor_Cuentas.java` | Visitor | double dispatch, 2 visitors sobre 1 jerarquía, sin `instanceof` |
+| `Ejercicio54_Singleton_Logger.java` | Singleton | estado compartido entre métodos |
+| `Ejercicio55_Factory_Figuras.java` | Factory | área polimórfica, redondeo locale-independiente |
+| `Ejercicio56_Strategy_Orden.java` | Strategy | criterio de orden intercambiable (sort sin loop anidado) |
+| `Ejercicio57_Visitor_Figuras.java` | Visitor | suma de área + conteo por tipo |
+| `Ejercicio58_Visitor_Empleados.java` | Visitor | nómina + reporte; regla de sueldo en el visitor |
+| `Ejercicio64_Singleton_Configuracion.java` | Singleton | clave/valor, update-or-insert |
+| `Ejercicio65_Factory_Animales.java` | Factory | sonido polimórfico por tipo |
+| `Ejercicio66_Strategy_Envio.java` | Strategy | costo por tipo de envío |
+| `Ejercicio67_Visitor_Documentos.java` | Visitor | exportar texto distinto por tipo de documento |
 
 ## Enunciados para construir tú (active recall)
 

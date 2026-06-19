@@ -12,6 +12,9 @@ Puente entre Prueba 1 (fundamentos) y Prueba 2 (patrones). El curso EXIGE este e
 ## Resuelto (referencia)
 
 - `Ejercicio49_ISistema_Impl.java` — interfaz `ISistema` + `SistemaImpl`, programar-contra-interfaz, validación de duplicado con método extraído.
+- `Ejercicio59_IRepositorio_Impl.java` — `IRepositorio` + impl, swap-remove, sin duplicados, búsqueda extraída.
+- `Ejercicio60_IPila_Array.java` — `IPila` + `PilaArray` (LIFO, pop/peek seguros en vacía).
+- `Ejercicio61_ICola_Circular.java` — `ICola` + `ColaCircular` (FIFO con wrap por módulo).
 
 ## Enunciados para construir tú (active recall)
 
