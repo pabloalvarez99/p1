@@ -1,0 +1,4 @@
+nacional;LA100;150;alta
+internacional;LA800;300;baja
+carga;LA900;0;alta
+nacional;LA200;120;baja

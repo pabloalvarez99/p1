@@ -1,0 +1,4 @@
+mensual;Ana;efectivo
+anual;Beto;tarjeta
+trimestral;Cata;transferencia
+mensual;Dani;tarjeta
