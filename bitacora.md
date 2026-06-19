@@ -41,3 +41,16 @@
 - Lección: encoding consola Windows muestra `Montaña` como `Monta�a` en stdout, pero `equals` interno funciona porque ambos lados leen del mismo encoding del archivo.
 - Pendiente: Modelo de Dominio + Diagrama de Clases en PDF en raíz del repo (entregable de pauta, fuera de scope de código).
 - Commit: `51b8c5c` — pushed a `origin/master`.
+
+## 2026-06-19 — Blueprint 90 días + banco Prueba 2 (interfaces + patrones)
+
+- Objetivo del alumno: 6+ h/día, partir desde OOP básico, **aprobar Prueba 1 + Prueba 2 (nivel top 1%)** en 90 días (hoy → ~2026-09-17).
+- Recon: repo remoto `Claptzzz/Ayudantias-POO` mapeado. Confirma curso en 2 mitades — Prueba 1 (fundamentos→archivos→menús, ya cubierto en `ejercicios/Nivel1-6`) y Prueba 2 (interfaces + capas `dominio`/`logica` + patrones Factory/Strategy/Visitor/Singleton). Test bank = `Material Pruebas Pasadas/` + ayudantías 2025-I/II + 2026-I.
+- Idioma del curso extraído de fuente real: Factory con `switch` expr + `default -> throw`; Visitor con `aceptar(v)`/`visitar(this)` (double dispatch, overload por concreta); Strategy interfaz 1-método + `Selector.seleccionar(...)`; capas `logica` (interfaces+App) / `dominio` (impls).
+- Creado `aprendizaje/blueprint-90dias.md` — motor diario 6h (R/A/B/C/D/E), 4 pilares (recall/spaced/interleaving/Feynman), arco de 5 fases con gates, rúbrica top-1%, reglas no negociables.
+- Creado `aprendizaje/flashcards.md` — mazo SRS sembrado (12 declarativas + 7 procedurales), intervalos 1·3·7·16·35.
+- Nuevos niveles de banco:
+  - `Nivel7_Interfaces_Arquitectura/` — README (10 enunciados) + `Ejercicio49_ISistema_Impl` (resuelto).
+  - `Nivel8_Patrones/` — README (13 enunciados) + 4 resueltos: `50_Singleton_Banco`, `51_Factory_Cuentas`, `52_Strategy_Despacho`, `53_Visitor_Cuentas`.
+- Verificado: `javac` (JDK 21) compila los 5; salida de cada uno coincide con "salida esperada" del header. Visitor: 900/1700/3500, total 6100.
+- Pendiente (rollout en `tasks/todo.md`): más variantes por patrón (Logger, Figuras, Orden), `Nivel9_Integracion` (Factory+Strategy+Visitor por capas), `error-log.md`, anclar fechas reales de prueba.
