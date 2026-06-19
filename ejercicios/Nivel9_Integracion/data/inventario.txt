@@ -1,0 +1,2 @@
+perecible;Leche;800
+duradero;Sarten;12000
