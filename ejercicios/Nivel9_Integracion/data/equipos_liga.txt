@@ -1,0 +1,4 @@
+Leones;5;2;1
+Pumas;6;0;2
+Condores;3;3;2
+Tiburones;6;1;1

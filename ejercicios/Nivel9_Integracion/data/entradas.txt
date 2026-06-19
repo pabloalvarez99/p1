@@ -1,0 +1,4 @@
+general;estudiante
+vip;general
+palco;general
+general;tercera
