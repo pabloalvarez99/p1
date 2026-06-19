@@ -1,0 +1,4 @@
+planta;Ana;1000;200
+contrata;Beto;800;-
+planta;Cata;1200;-
+contrata;Dani;900;100
