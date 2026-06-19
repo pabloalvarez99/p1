@@ -26,6 +26,9 @@ Singleton · Factory · Strategy · Visitor — en el **idioma exacto del curso*
 | `Ejercicio65_Factory_Animales.java` | Factory | sonido polimórfico por tipo |
 | `Ejercicio66_Strategy_Envio.java` | Strategy | costo por tipo de envío |
 | `Ejercicio67_Visitor_Documentos.java` | Visitor | exportar texto distinto por tipo de documento |
+| `Ejercicio69_Strategy_Pago.java` | Strategy | medio de pago intercambiable (recargo tarjeta) |
+| `Ejercicio70_Visitor_Expresion.java` | Visitor | árbol de expresión recursivo (evaluar + imprimir) — clásico |
+| `Ejercicio71_Factory_Notificacion.java` | Factory | notificación por canal (email/sms/push) |
 
 ## Enunciados para construir tú (active recall)
 
