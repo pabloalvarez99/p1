@@ -92,3 +92,10 @@ Pendiente real: usuario debe dar fechas reales de Prueba 1/2 → re-anclar `cale
 - Twists cubiertos 12/12: tipo-no-participa, filtro, top-N/ranking, validación/overlap, join, strategy-por-reglas, visitor-muta-vs-lee, menú, sentinel, singleton-sistema, escribir-archivo, dos-archivos.
 - Convención banco: 1 archivo por ejercicio, nombres de clase únicos por carpeta (sufijos/dominios distintos) → `javac *.java` por nivel sin `duplicate class`.
 - 26 commits en la sesión, todos pushed a `origin/master`. Banco saturado: nuevos sistemas repetirían formas ya cubiertas con otro dominio.
+
+## 2026-06-19 — Soluciones de referencia de los 9 mocks
+
+- `aprendizaje/mocks/soluciones/` — una solución por mock, cada una en su carpeta aislada (`parking, gimnasio, aerolinea, restaurante, biblioteca, rpg, banco, hotel, refugio`) + su `.txt` de datos + README "mira-solo-después-de-intentar".
+- **9/9 compilan y corren (JDK 21); salida idéntica a la "salida esperada" del mock** (verificado en sweep final).
+- Fixes de consistencia en mocks al escribir las soluciones: `mock-prueba2-rpg` (faltaba línea de daño de Bjorn) y `mock-prueba1` (salida esperada alineada al output real con stdin por pipe; menú se reimprime cada vuelta).
+- Gotcha: interés `saldo*1.05` en double → artefacto float (`1050.0000000000001`); fix = redondear `Math.round(x*100)/100.0` en el visitor.
