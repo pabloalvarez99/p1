@@ -13,6 +13,9 @@ Sistemas completos por capas que **combinan patrones** + lectura de archivo, com
 | `Ejercicio73_Universidad_Factory_Visitor.java` | Factory + Visitor + ISistema (reporte con estado + promedio) | `data/alumnos.txt` |
 | `Ejercicio74_Tienda_Factory_Strategy_Visitor.java` | Factory + Strategy + Visitor (descuento por categoría) | `data/productos.txt` |
 | `Ejercicio75_Inventario_Menu.java` | Factory + Visitor + ISistema + **menú CLI** (while+switch) | `data/inventario.txt` |
+| `Ejercicio76_Hospital_Factory_Strategy_Visitor.java` | Factory + Strategy + Visitor (triage, edad promedio) | `data/pacientes.txt` |
+| `Ejercicio77_Streaming_Factory_Strategy_Visitor.java` | Factory + Strategy + Visitor (facturación mensual/anual) | `data/suscripciones.txt` |
+| `Ejercicio78_Flota_Factory_Visitor.java` | Factory + Visitor (capacidad + consumo promedio) | `data/flota.txt` |
 
 Cada uno demuestra:
 - **Factory** crea entidades por `tipo` desde cada línea del archivo.

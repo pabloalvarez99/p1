@@ -1,0 +1,4 @@
+auto;AA11;5
+camion;BB22;20
+moto;CC33;2
+auto;DD44;5

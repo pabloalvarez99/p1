@@ -1,0 +1,4 @@
+basico;Ana;mensual
+premium;Beto;anual
+familiar;Cata;mensual
+premium;Dani;anual

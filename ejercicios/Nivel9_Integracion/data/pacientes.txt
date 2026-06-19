@@ -1,0 +1,4 @@
+adulto;Ana;30;alta
+pediatrico;Beto;8;media
+geriatrico;Cata;75;baja
+adulto;Dani;45;alta
