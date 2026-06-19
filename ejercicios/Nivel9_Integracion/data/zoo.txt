@@ -1,0 +1,4 @@
+leon;Simba;190
+pinguino;Pingu;25
+serpiente;Kaa;8
+leon;Nala;160

@@ -8,6 +8,7 @@ Sistemas completos por capas que **combinan patrones** + lectura de archivo, com
 |---|---|---|
 | `Ejercicio62_Banco_Factory_Visitor.java` | Factory + Visitor + ISistema/Impl | `data/cuentas.txt` |
 | `Ejercicio63_Misiones_Strategy_Visitor.java` | Factory + Strategy + Visitor | `data/misiones.txt` |
+| `Ejercicio68_Zoo_Factory_Strategy_Visitor.java` | Factory + Strategy + Visitor | `data/zoo.txt` |
 
 Cada uno demuestra:
 - **Factory** crea entidades por `tipo` desde cada línea del archivo.
