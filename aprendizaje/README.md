@@ -1,5 +1,17 @@
 # aprendizaje/ — Sistema 90 días para top 1% en POO + Patrones
 
+## 🚨 PRUEBA EL LUNES (2026-06-22) — EMPIEZA AQUÍ
+
+Modo emergencia, fin de semana. Lee en este orden:
+1. **`cram-fin-de-semana.md`** — plan hora a hora viernes→lunes.
+2. **`plantilla-prueba2.md`** + **`ejercicios/Nivel9_Integracion/Ejercicio72_Plantilla_Minima.java`** — el esqueleto que memorizas.
+3. **`chuleta-mental.md`** — lo que llevas en la cabeza a la prueba.
+4. Drills: estudia `Nivel9/Ejercicio62,63,68` → reescríbelos en frío → sienta `mocks/mock-prueba2.md` y `mock-prueba2-rpg.md`. Registra en `drills-cronometrados.md`.
+
+**Dormir 8 h el domingo.** El plan 90 días (abajo) es para DESPUÉS de esta prueba.
+
+---
+
 Kit completo, neuro-optimizado (active recall · spaced repetition · interleaving · Feynman). Objetivo: **aprobar Prueba 1 + Prueba 2 a nivel top 1% en 90 días** (6+ h/día, desde OOP básico).
 
 ## Empieza aquí (orden)
