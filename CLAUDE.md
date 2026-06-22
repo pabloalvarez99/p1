@@ -4,7 +4,7 @@ Repo de estudio de Programación Orientada a Objetos (Java). Preparación de pru
 
 ## Prioridad del proyecto
 
-- **Activo:** `ejercicios/` (Nivel 1 → 6, dificultad creciente).
+- **Activo:** `ejercicios/` (Nivel 0 → 9, dificultad creciente) + `aprendizaje/` (sistema de estudio: blueprint 90d, cram, plantillas, mocks + soluciones).
 - **Referencia:** PDFs en root (`Prueba 1 - POO.pdf`, `Prueba R - POO.pdf`, `Prueba1.pdf`, `Prueba1R.pdf`, `Prueba_1_POO_*.pdf`, `libro-poo-v20231023.pdf`), `EjemploDeEjecucion.txt`, `piezas.txt`.
 - **Código nuevo por defecto:** dentro del nivel correspondiente en `ejercicios/Nivel{N}_*/`. No mezclar niveles.
 - **Pausado:** ninguno.
@@ -15,12 +15,17 @@ Repo de estudio de Programación Orientada a Objetos (Java). Preparación de pru
 - **Sin dependencias externas.** Solo JDK estándar (`Scanner`, arreglos fijos, `String.split`).
 - **Sin frameworks, sin DB, sin red, sin deploy.**
 - **Estructura:**
+  - `ejercicios/Nivel0_OOP_Basico/` — ejemplos RESUELTOS de arranque (clase, encapsulación, static, herencia, polimorfismo).
   - `ejercicios/Nivel1_Fundamentos/` — clase, atributos, static, arreglos fijos.
   - `ejercicios/Nivel2_Herencia/` — `abstract`, `override`, polimorfismo.
   - `ejercicios/Nivel3_Composicion/` — objetos en objetos, grid 2D, movimiento N/S/E/O.
   - `ejercicios/Nivel4_Lectura_Archivos/` — `Scanner`, CSV, header, bloques.
   - `ejercicios/Nivel5_Menus_CLI/` — `while + switch`, validación, reportes.
   - `ejercicios/Nivel6_Examenes_Completos/` — sistemas tipo prueba real.
+  - `ejercicios/Nivel7_Interfaces_Arquitectura/` — interfaces, `ISistema`/`Impl`, programar-contra-interfaz, estructuras sobre arreglo fijo.
+  - `ejercicios/Nivel8_Patrones/` — Singleton, Factory, Strategy, Visitor (resueltos + enunciados).
+  - `ejercicios/Nivel9_Integracion/` — Prueba 2 real: patrones combinados + lectura de archivo por capas (16 sistemas resueltos).
+  - `aprendizaje/` — blueprint 90d, calendario, cram, plantilla/chuleta, teoría, flashcards, error-log, twists, `mocks/` + `mocks/soluciones/`.
 
 ## Convenciones (reglas reales de prueba)
 
