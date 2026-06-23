@@ -1,0 +1,5 @@
+CasaIndependiente,Siempreviva,742,Springfield,120000000,50000
+CasaCondominio,LosAlamos,100,Vitacura,200000000,B,80000
+CasaUsoComercial,Alameda,1234,Santiago,90000000,Alcoholes
+Departamento,Apoquindo,5000,LasCondes,80000000,505,T2
+EspacioComercial,Ahumada,55,Santiago,150000000,12,Comercial

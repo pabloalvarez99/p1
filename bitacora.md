@@ -117,3 +117,11 @@ Pendiente real: usuario debe dar fechas reales de Prueba 1/2 → re-anclar `cale
 - Nuevos docs: `aprendizaje/examen-real-analisis.md`, `aprendizaje/ruteo-guia.md` (con ruteo 2024 resuelto: paridad RUT→Factory, GUI dibujada, B5 listener, DO_NOTHING_ON_CLOSE).
 - Memoria persistida: `prueba2-real-conventions` (convenciones reales que mandan sobre ayudantías).
 - Commits: `10a7d2d` (jurassic+análisis), `e28e289` (ruteo), `b713a96` (hotel).
+
+## 2026-06-19 — Trilogía de exámenes reales completa + guías de los 3 componentes
+
+- `aprendizaje/diagrama-clases-guia.md` — el diagrama en papel (15-20%): notación UML + diagramas ASCII resueltos de Jurassic y Hotel.
+- `aprendizaje/dia-de-prueba.md` — playbook de las 3 horas (orden, reparto de tiempo, árbol de decisión, anti-pánico).
+- `ejercicios/Nivel9_Integracion/eclipse_propiedades/` — **Property Boss (examen 2023)**: 2 visitors (sin/con admin) con fórmulas condicionales por tipo + atributos opcionales + parseo PXX (505→piso 5). Verificado a mano (10/10 montos exactos). Nota: números del PDF son para datos ocultos; estos son para datos de ejemplo propios.
+- Cobertura: los 3 componentes calificados (ruteo 30%, diagrama 20%, sistema) + los 3 problemas reales resueltos (Jurassic Visitor, Hotel Singleton+Factory, Property Boss Visitor-condicional).
+- 4 sistemas en paquetes Eclipse compilan (banco, misiones, jurassic, hotel) + propiedades. Commits: `5c0ebc8` (diagrama), `a6eb9d9` (día-prueba), + este lote.

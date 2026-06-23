@@ -46,6 +46,7 @@ Cada uno trae guía paso a paso para recrearlo en Eclipse de cero (su `README.md
 
 - `eclipse_jurassic/` — **EXAMEN REAL 2024 resuelto** (New Jurassic World): Visitor obligatorio, **I/O solo en App**, `List`, CSV con **coma**. El molde más fiel a la prueba. Ver `../../aprendizaje/examen-real-analisis.md`.
 - `eclipse_hotel/` — **EXAMEN REAL 2023 resuelto** (Hotel EIC): **Singleton + Factory** + archivo por bloques + lista de espera. El otro combo que cae (sin Visitor). Salida idéntica al PDF.
+- `eclipse_propiedades/` — **EXAMEN REAL 2023 resuelto** (Property Boss): **2 visitors** (ingresos sin/con admin) con fórmulas condicionales por tipo + atributos opcionales + parseo PXX. El Visitor más difícil. Verificado a mano.
 
 ## Enunciados para construir tú
 
