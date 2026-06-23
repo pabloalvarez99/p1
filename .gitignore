@@ -33,3 +33,5 @@ hs_err_pid*
 # Salida generada por ejercicios (write-to-file)
 salida.txt
 **/salida.txt
+reporte.txt
+**/reporte.txt

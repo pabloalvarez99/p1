@@ -1,0 +1,5 @@
+P1,111,ANA,perro,25
+P2,222,BETO,gato,4
+P3,333,CATA,exotico,2
+P4,444,DANI,perro,40
+PX,111,ANA,gato,3
