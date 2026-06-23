@@ -1,0 +1,5 @@
+PKG1,111,ANA,fragil,3
+PKG2,222,BETO,refrigerado,-5
+PKG300,333,CATA,estandar,8
+PKG400,444,DANI,refrigerado,4
+PKGX,111,ANA,fragil,1

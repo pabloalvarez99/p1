@@ -1,6 +1,6 @@
 # Mock Recuperativo — Gestión de Bodegas (sit cold, 3 h)
 
-> Mismo molde que tu examen (Estacionamiento UCN), dominio distinto. Resuélvelo EN FRÍO sin mirar `eclipse_estacionamiento`. Compila, corre, compara con la salida esperada. Solución de referencia: se publica la próxima vuelta del loop (`eclipse_bodegas`).
+> Mismo molde que tu examen (Estacionamiento UCN), dominio distinto. Resuélvelo EN FRÍO sin mirar `eclipse_estacionamiento`. Compila, corre, compara con la salida esperada. Solución de referencia (mira SOLO después): `../../ejercicios/Nivel9_Integracion/eclipse_bodegas/` (verificada, salida exacta).
 
 ## Enunciado
 
