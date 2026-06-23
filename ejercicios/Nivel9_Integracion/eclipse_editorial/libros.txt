@@ -1,0 +1,5 @@
+L1,Quijote,100,A1
+L2,RedesHoy,50,A2
+L3,Versos,30,A3
+L4,QuijoteII,80,A1
+L5,Huerfano,200,AX

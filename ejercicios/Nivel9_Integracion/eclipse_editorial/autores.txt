@@ -1,0 +1,4 @@
+A1,111,ANA,novelista,3
+A2,222,BETO,tecnico,redes
+A3,333,CATA,poeta,5
+AX,111,ANA,poeta,1
