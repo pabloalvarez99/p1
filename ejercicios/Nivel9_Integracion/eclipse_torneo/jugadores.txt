@@ -1,0 +1,5 @@
+J1,111,ANA,fps,1500
+J2,222,BETO,moba,1800
+J3,333,CATA,fps,1200
+J4,444,DANI,estrategia,2000
+JX,111,ANA,moba,900
