@@ -3,6 +3,8 @@
 ## 🚨 PRUEBA EL LUNES (2026-06-22) — EMPIEZA AQUÍ
 
 > **LEE PRIMERO `examen-real-analisis.md`** — análisis de las 2 Pruebas 2 REALES del curso. Corrige supuestos que cuestan puntos: CSV con **coma**, `List` permitido, **I/O solo en App**, sin gets/sets de más, **Visitor = obligatorio**. Molde fiel resuelto: `../ejercicios/Nivel9_Integracion/eclipse_jurassic/` (examen 2024).
+>
+> **EL LUNES, lee `dia-de-prueba.md`** — plan de las 3 horas: orden (ruteo → diagrama en papel → sistema), reparto de tiempo, árbol de decisión de patrón, checklist y protocolo anti-pánico.
 
 Modo emergencia, fin de semana. Lee en este orden:
 1. **`cram-fin-de-semana.md`** — plan hora a hora viernes→lunes.
