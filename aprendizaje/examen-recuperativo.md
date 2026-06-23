@@ -40,6 +40,7 @@ El enunciado dice "más **letras**", pero el ejemplo oficial empareja `XY12345` 
 4. **Varía el dominio**: rehazlo cambiando "vehículos" por otra cosa (productos, animales) manteniendo las 4 mecánicas. Eso prueba que dominas el patrón, no el ejemplo. Mock listo: `mocks/mock-recuperativo-bodegas.md` (+ solución `eclipse_bodegas`).
 4b. **Practica agregar un tipo nuevo** (el enunciado lo pide): ver `extensibilidad-visitor.md` — qué tocar + el gotcha del `import` + el trade-off del Visitor.
 5. **Repasa** `examen-real-analisis.md` (convenciones: coma, List, I/O en App, javadoc) y `dia-de-prueba.md` (plan de 3 h).
+5b. **Lee `recuperativo-casos-borde.md`** — las 10 trampas específicas de este problema (patente "más letras", moto sin minutos, orden acumular→política, etc.) para no perder puntos tontos.
 6. **Duerme** la noche anterior.
 
 ## Checklist de entrega
