@@ -33,7 +33,7 @@ libro;Rayuela
 - Visitor con double dispatch: cada `Recurso.aceptar(v)` hace `v.visitar(this)`. **Sin `instanceof`.**
 - Factory retorna la abstracción, no la concreta.
 - Strategy: la decisión vive en el `Selector`, no en el cliente.
-- Atributos `private`, arreglos fijos, sin loops anidados.
+- Atributos `private`, sin loops anidados. (En la Prueba 2 real `List` está permitido; CSV suele ser **coma**. Ver `examen-real-analisis.md`.)
 
 ## Salida esperada
 

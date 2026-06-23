@@ -1,6 +1,8 @@
 # Chuleta mental — lo que llevas EN LA CABEZA a la prueba
 
 > No es para copiar (es mental). Son los 7 fragmentos que debes poder escribir sin pensar. Relee esto el lunes antes de entrar.
+>
+> ⚠️ **AJUSTE EXAMEN REAL** (ver `examen-real-analisis.md`): en la **Prueba 2** el separador del CSV suele ser **coma `,`** (no `;`), **`List` está permitido** (no te obligues a arreglo fijo) y **la I/O va en `App`**. Los fragmentos de abajo usan `;` por costumbre de ayudantía — usa lo que diga el enunciado.
 
 ## 1. Factory (switch expression)
 ```java
@@ -62,7 +64,7 @@ private void aplicar(V v) { for (int i=0;i<n;i++) elementos[i].aceptar(v); }
 ---
 
 ## Reglas que cuestan puntos si las olvidas
-`private` · arreglos fijos · **sin loops anidados** (extrae `existe`/`buscar`/`aplicar`) · **sin `instanceof` en el padre** · `toString()` en modelos · validar al insertar · Factory `default -> throw` · `default` en switch expression (obligatorio).
+`private` · **sin loops anidados** (extrae `existe`/`buscar`/`aplicar`) · **sin `instanceof` en el padre** · `toString()` en modelos · validar al insertar · Factory `default -> throw` · `default` en switch expression (obligatorio). · Colección: **arreglo fijo en P1, `List` OK en P2**. · **I/O solo en `App`** (P2).
 
 ## Si te trabas
 Escribe primero la **interface ISistema** (copia las operaciones del enunciado). Luego el `abstract` + subtipos. El resto es la plantilla. No empieces por el `main`.

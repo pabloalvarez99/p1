@@ -30,7 +30,7 @@ guerrero;Bjorn;130
 
 - Programar contra `ISistemaJuego`. Visitor con double dispatch, **sin `instanceof`**.
 - Factory retorna `Personaje` (abstracción). Strategy: decisión en el `Selector`.
-- `private`, arreglos fijos, sin loops anidados, `toString()`.
+- `private`, sin loops anidados, `toString()`. (P2 real: `List` OK, CSV coma — ver `examen-real-analisis.md`.)
 
 ## Salida esperada (nivel de ataque = 5)
 

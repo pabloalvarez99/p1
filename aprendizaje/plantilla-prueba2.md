@@ -2,6 +2,8 @@
 
 > El 80% de una Prueba 2 es ESTE esqueleto. Memorízalo hasta escribirlo en blanco en ~10 min. Luego solo rellenas el dominio del enunciado.
 > Versión runnable mínima: `ejercicios/Nivel9_Integracion/Ejercicio72_Plantilla_Minima.java` (compila/corre).
+>
+> ⚠️ **AJUSTE EXAMEN REAL** (ver `examen-real-analisis.md` + moldes `eclipse_jurassic`/`eclipse_hotel`): en la **Prueba 2** real usa **`List` + `split(",")` + I/O en `App`** (esta plantilla muestra estilo ayudantía con arreglo fijo y `;`). Sustituye `private X[] elementos = new X[100]` por `private List<X> elementos = new ArrayList<>()` y `split(";")` por el separador del enunciado (suele ser coma).
 
 ## Mapa mental (qué va dónde)
 

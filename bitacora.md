@@ -125,3 +125,10 @@ Pendiente real: usuario debe dar fechas reales de Prueba 1/2 → re-anclar `cale
 - `ejercicios/Nivel9_Integracion/eclipse_propiedades/` — **Property Boss (examen 2023)**: 2 visitors (sin/con admin) con fórmulas condicionales por tipo + atributos opcionales + parseo PXX (505→piso 5). Verificado a mano (10/10 montos exactos). Nota: números del PDF son para datos ocultos; estos son para datos de ejemplo propios.
 - Cobertura: los 3 componentes calificados (ruteo 30%, diagrama 20%, sistema) + los 3 problemas reales resueltos (Jurassic Visitor, Hotel Singleton+Factory, Property Boss Visitor-condicional).
 - 4 sistemas en paquetes Eclipse compilan (banco, misiones, jurassic, hotel) + propiedades. Commits: `5c0ebc8` (diagrama), `a6eb9d9` (día-prueba), + este lote.
+
+## 2026-06-19 — Auditoría de consistencia (QA, no contenido nuevo)
+
+- Detectado defecto: docs P2 escritos ANTES de leer exámenes reales (`plantilla-prueba2`, `chuleta-mental`, `mock-prueba2`, `mock-prueba2-rpg`) decían `split(";")` y "arreglos fijos" → **contradecían** `examen-real-analisis.md` (coma, `List`, I/O en App). Riesgo: confundir al alumno el finde.
+- Fix: banner "⚠️ AJUSTE EXAMEN REAL" en plantilla y chuleta + aclarada la regla colección (arreglo fijo P1 / `List` P2) + notas en los 2 mocks P2. Los docs de P1 quedan intactos (P1 sí usa arreglos fijos — correcto).
+- Verificación: **9/9 soluciones de mocks coinciden exacto con su golden `esperado.txt`**; **5/5 sistemas en paquetes compilan**; **0 referencias rotas** (Ejercicios .java, carpetas eclipse_*, docs .md cruzados).
+- Sin contenido nuevo: solo consistencia/QA. El kit ya estaba saturado.
