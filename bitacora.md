@@ -99,3 +99,10 @@ Pendiente real: usuario debe dar fechas reales de Prueba 1/2 → re-anclar `cale
 - **9/9 compilan y corren (JDK 21); salida idéntica a la "salida esperada" del mock** (verificado en sweep final).
 - Fixes de consistencia en mocks al escribir las soluciones: `mock-prueba2-rpg` (faltaba línea de daño de Bjorn) y `mock-prueba1` (salida esperada alineada al output real con stdin por pipe; menú se reimprime cada vuelta).
 - Gotcha: interés `saldo*1.05` en double → artefacto float (`1050.0000000000001`); fix = redondear `Math.round(x*100)/100.0` en el visitor.
+
+## 2026-06-19 — Auto-corrector + pivote a flujo Eclipse
+
+- `aprendizaje/mocks/check.ps1` (corrector CLI opcional, PASS/FAIL+diff, verificado) + `esperado.txt` golden por mock (útiles para comparar a ojo en consola Eclipse).
+- **Dato clave del alumno:** trabaja en **Eclipse (Java/Oracle) recreando los ejercicios de cero**, no desde terminal → tooling CLI tiene bajo fit. Guardado en memoria (`eclipse-from-scratch-workflow`).
+- **Pivote:** `ejercicios/Nivel9_Integracion/eclipse_banco/` = el banco SEPARADO en paquetes `logica`/`dominio` + `App`, con guía paso a paso para recrearlo en Eclipse. Verificado: `javac logica/*.java dominio/*.java` + `java logica.App` → salida exacta ($7500.0).
+- Lección: para este alumno, entregar referencias en paquetes + copy-paste-ready + "salida esperada" para eyeball, no scripts.
