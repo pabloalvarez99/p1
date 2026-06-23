@@ -1,0 +1,5 @@
+MAT1,111,ANA,papel,100
+MAT2,222,BETO,vidrio,transparente
+MAT300,333,CATA,plastico,1
+MAT400,444,DANI,vidrio,transparente
+MATX,111,ANA,papel,80
