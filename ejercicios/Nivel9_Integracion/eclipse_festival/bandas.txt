@@ -1,0 +1,5 @@
+B1,111,ANA,rock,120
+B2,222,BETO,jazz,5
+B3,333,CATA,electronica,128
+B4,444,DANI,rock,90
+BX,111,ANA,jazz,3
