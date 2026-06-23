@@ -1,0 +1,5 @@
+E1,111,ANA,pregrado,INF
+E2,222,BETO,postgrado,IND
+E3,333,CATA,pregrado,INF
+E4,444,DANI,intercambio,CIV
+EX,111,ANA,pregrado,CIV
