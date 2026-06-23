@@ -1,0 +1,5 @@
+M1,Paracetamol,generico,500,bioequivalente
+M2,Tapsin,marca,1500,Bayer
+M3,Clonazepam,controlado,3000,1
+M4,Ibuprofeno,generico,700,bioequivalente
+M1,Otro,marca,9999,Pfizer
