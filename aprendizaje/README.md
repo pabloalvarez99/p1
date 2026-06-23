@@ -1,6 +1,12 @@
 # aprendizaje/ — Sistema 90 días para top 1% en POO + Patrones
 
-## 🚨 PRUEBA EL LUNES (2026-06-22) — EMPIEZA AQUÍ
+## 🎯 TU PRÓXIMA PRUEBA = EXAMEN RECUPERATIVO — EMPIEZA AQUÍ
+
+> Es el **Examen Recuperativo / Recalificación** (Estacionamiento UCN). Prep específica: **`examen-recuperativo.md`** + solución completa verificada en `../ejercicios/Nivel9_Integracion/eclipse_estacionamiento/`. Mecánicas nuevas: **Factory de Sistemas** (2 variantes), **join 2 archivos + acumular**, **unicidad por dueño**, filtros en Visitor. Lee eso primero.
+
+---
+
+## (Referencia previa) Prueba 2 estándar — EMPIEZA AQUÍ
 
 > **LEE PRIMERO `examen-real-analisis.md`** — análisis de las 2 Pruebas 2 REALES del curso. Corrige supuestos que cuestan puntos: CSV con **coma**, `List` permitido, **I/O solo en App**, sin gets/sets de más, **Visitor = obligatorio**. Molde fiel resuelto: `../ejercicios/Nivel9_Integracion/eclipse_jurassic/` (examen 2024).
 >
