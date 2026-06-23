@@ -106,3 +106,14 @@ Pendiente real: usuario debe dar fechas reales de Prueba 1/2 → re-anclar `cale
 - **Dato clave del alumno:** trabaja en **Eclipse (Java/Oracle) recreando los ejercicios de cero**, no desde terminal → tooling CLI tiene bajo fit. Guardado en memoria (`eclipse-from-scratch-workflow`).
 - **Pivote:** `ejercicios/Nivel9_Integracion/eclipse_banco/` = el banco SEPARADO en paquetes `logica`/`dominio` + `App`, con guía paso a paso para recrearlo en Eclipse. Verificado: `javac logica/*.java dominio/*.java` + `java logica.App` → salida exacta ($7500.0).
 - Lección: para este alumno, entregar referencias en paquetes + copy-paste-ready + "salida esperada" para eyeball, no scripts.
+
+## 2026-06-19 — Anclaje a EXÁMENES REALES (lo más valioso)
+
+- Bajé y leí las 2 Pruebas 2 reales del remoto (`Material Pruebas Pasadas/Segundas Pruebas`): **2024-06-22 New Jurassic World** y **2023-12-09 Property Boss + Hotel EIC**. Esto corrige supuestos que venían de las ayudantías.
+- **Hallazgos que corrigen el material** (ver `aprendizaje/examen-real-analisis.md`): CSV con **coma** (no `;`); **`List` permitido** (arreglos fijos = regla P1); **I/O solo en App**; **sin gets/sets de más**; **Visitor = obligatorio**, Singleton = el Sistema, Factory = crear tipos; Ruteo (Singleton+Factory+**Swing**) ≈30%; diagrama en papel; export `.zip`.
+- Resueltos al estilo real (paquetes, verificados):
+  - `ejercicios/Nivel9_Integracion/eclipse_jurassic/` — Visitor (examen 2024). Cálculos chequeados a mano.
+  - `ejercicios/Nivel9_Integracion/eclipse_hotel/` — Singleton+Factory (examen 2023). **Salida idéntica al PDF** (Ganancia 120000).
+- Nuevos docs: `aprendizaje/examen-real-analisis.md`, `aprendizaje/ruteo-guia.md` (con ruteo 2024 resuelto: paridad RUT→Factory, GUI dibujada, B5 listener, DO_NOTHING_ON_CLOSE).
+- Memoria persistida: `prueba2-real-conventions` (convenciones reales que mandan sobre ayudantías).
+- Commits: `10a7d2d` (jurassic+análisis), `e28e289` (ruteo), `b713a96` (hotel).
