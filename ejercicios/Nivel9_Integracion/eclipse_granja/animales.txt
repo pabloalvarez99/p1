@@ -1,0 +1,5 @@
+AN1,111,ANA,vaca,holstein
+AN2,222,BETO,gallina,2
+AN3,333,CATA,oveja,18
+AN4,444,DANI,vaca,jersey
+ANX,111,ANA,gallina,1
