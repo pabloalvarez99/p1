@@ -132,3 +132,12 @@ Pendiente real: usuario debe dar fechas reales de Prueba 1/2 → re-anclar `cale
 - Fix: banner "⚠️ AJUSTE EXAMEN REAL" en plantilla y chuleta + aclarada la regla colección (arreglo fijo P1 / `List` P2) + notas en los 2 mocks P2. Los docs de P1 quedan intactos (P1 sí usa arreglos fijos — correcto).
 - Verificación: **9/9 soluciones de mocks coinciden exacto con su golden `esperado.txt`**; **5/5 sistemas en paquetes compilan**; **0 referencias rotas** (Ejercicios .java, carpetas eclipse_*, docs .md cruzados).
 - Sin contenido nuevo: solo consistencia/QA. El kit ya estaba saturado.
+
+## 2026-06-19 — OBJETIVO REAL: Examen Recuperativo (Estacionamiento UCN)
+
+- El alumno confirmó que su próxima prueba es el **Recuperativo/Recalificación** (`Material Pruebas Pasadas/Recas`), NO la Prueba 2 estándar. Leí el PDF real (8-jul-2024, "Gestión de Estacionamiento UCN", 1000 pts).
+- Resuelto completo y verificado: `ejercicios/Nivel9_Integracion/eclipse_estacionamiento/` (14 .java). Reproduce el formato del ejemplo del PDF: NORMAL 486/42/3588, ALTERNATIVA 0/0/3000. Datos reconstruidos desde el ejemplo (limpios; los del PDF son del .txt oculto de Campus Virtual).
+- Mecánicas nuevas (no estaban en P1/P2): **SistemaFactory de 2 variantes** (Normal/Alternativo vía Template Method `minutosEfectivos`), **join de 2 archivos + acumular** (patente), **unicidad por dueño** (`Set<String> ruts` → omitir), **filtros dentro del Visitor**, fórmula condicional de camión, patente más larga con empates.
+- Trampa detectada: "patente con más letras" — el ejemplo oficial empareja por **largo total** (7=7), no letras alfabéticas. Flag para el día de la prueba.
+- Prep: `aprendizaje/examen-recuperativo.md` (formato, 4 mecánicas nuevas, plan, checklist). Banners/READMEs reorientados a este objetivo. Memoria: `examen-recuperativo-target`.
+- Commit: `1e47339`.
