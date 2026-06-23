@@ -8,6 +8,7 @@ Modo emergencia, fin de semana. Lee en este orden:
 3. **`chuleta-mental.md`** — lo que llevas en la cabeza a la prueba.
 4. Drills: estudia `Nivel9/Ejercicio62,63,68` → reescríbelos en frío → sienta los mocks de `mocks/` (biblioteca, RPG, aerolínea, restaurante, banco-b con twist). Registra en `drills-cronometrados.md`.
 5. **`twists-prueba2.md`** — las 12 variaciones típicas (filtro, top-N, validación, menú, join…) y cómo resolver cada una en el esqueleto.
+6. **`eclipse-guia.md`** — recrear de cero en Eclipse: setup, paquetes, atajos que multiplican (Generate constructor/getters/toString), gotchas. **Moldes en paquetes:** `../ejercicios/Nivel9_Integracion/eclipse_banco` (2 patrones) y `eclipse_misiones` (3 patrones).
 
 **Dormir 8 h el domingo.** El plan 90 días (abajo) es para DESPUÉS de esta prueba.
 
