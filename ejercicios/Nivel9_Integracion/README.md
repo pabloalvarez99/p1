@@ -36,7 +36,9 @@ logica/    -> ISistemaBanco, VisitorCuenta, EstrategiaPlanificacion, App(main)
 dominio/   -> Cuenta + subtipos, CuentaFactory, *Visitor, Estrategia*, *Selector
 data/      -> cuentas.txt, misiones.txt
 ```
-En el banco van en UN archivo para compilar/correr directo.
+En el banco (este nivel) van en UN archivo para compilar/correr directo.
+
+**Versión real en paquetes (para Eclipse):** `eclipse_banco/` tiene el sistema del banco SEPARADO en `logica/` + `dominio/` + `App`, con guía paso a paso para recrearlo en Eclipse de cero (`eclipse_banco/README.md`). Compila/corre y da la misma salida. Úsalo como molde estructural de Prueba 2.
 
 ## Enunciados para construir tú
 
