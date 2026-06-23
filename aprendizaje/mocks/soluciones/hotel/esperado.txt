@@ -1,0 +1,7 @@
+Reserva rechazada (solapa): 101 [4-6]
+=== Reservas ===
+Simple 101 [1-5]
+Doble 102 [3-7]
+Suite 201 [1-10]
+Conteo -> Simple: 1, Doble: 1, Suite: 1
+Ingreso total: $1220000.0

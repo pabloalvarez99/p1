@@ -1,0 +1,9 @@
+=== Pedido ===
+Entrada Empanada $3000.0
+Fondo Lomo $12000.0
+Postre Helado $4000.0
+Fondo Pasta $9000.0
+Conteo -> Entradas: 1, Fondos: 2, Postres: 1
+Subtotal: $28000.0
+Propina (evento): $5600.0
+Total: $33600.0

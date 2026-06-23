@@ -1,0 +1,8 @@
+=== Membresias ===
+Mensual Ana (efectivo)
+Anual Beto (tarjeta)
+Trimestral Cata (transferencia)
+Mensual Dani (tarjeta)
+Conteo -> Mensual: 2, Trimestral: 1, Anual: 1
+Ingreso base: $335000.0
+Ingreso con descuentos: $329250.0

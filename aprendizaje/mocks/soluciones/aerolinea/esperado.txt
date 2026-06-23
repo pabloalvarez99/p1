@@ -1,0 +1,11 @@
+=== Vuelos ===
+Nacional LA100 (150 pax)
+Internacional LA800 (300 pax)
+Carga LA900 (0 pax)
+Nacional LA200 (120 pax)
+Conteo -> Nacionales: 2, Internacionales: 1, Carga: 1
+Total pasajeros: 570
+Precio LA100: $65000.0
+Precio LA800: $200000.0
+Precio LA900: $104000.0
+Precio LA200: $50000.0

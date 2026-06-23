@@ -1,0 +1,6 @@
+=== Cuentas ===
+Ahorro Ana $1050.0
+Corriente Beto $2040.0
+Bloqueada Cata $5000.0
+Ahorro Dani $3150.0
+Saldo total: $11240.0

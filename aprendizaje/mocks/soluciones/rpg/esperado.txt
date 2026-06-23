@@ -1,0 +1,11 @@
+=== Escuadron ===
+Guerrero Aldric (120 HP)
+Mago Lyra (70 HP)
+Arquero Finn (90 HP)
+Guerrero Bjorn (130 HP)
+Censo -> Guerreros: 2, Magos: 1, Arqueros: 1
+Vida total: 410
+Danio Aldric (cuerpo): 50
+Danio Lyra (magico): 60
+Danio Finn (distancia): 35
+Danio Bjorn (cuerpo): 50

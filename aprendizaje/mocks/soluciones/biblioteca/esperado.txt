@@ -1,0 +1,9 @@
+=== Catalogo ===
+[Libro] Cien Anos de Soledad
+[Revista] National Geographic
+[Audiolibro] El Principito
+[Libro] Rayuela
+Conteo -> Libros: 2, Revistas: 1, Audiolibros: 1
+Multa estudiante (5 dias): $500
+Multa docente (5 dias): $250
+Multa externo (5 dias): $1000

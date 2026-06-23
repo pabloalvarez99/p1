@@ -1,0 +1,31 @@
+--- Refugio ---
+1. Listar
+2. Costo total
+3. Contar por tipo
+4. Agregar
+0. Salir
+Perro Toby (3) - Guau
+Gato Michi (2) - Miau
+Conejo Bunny (1) - Toc
+Perro Rex (5) - Guau
+--- Refugio ---
+1. Listar
+2. Costo total
+3. Contar por tipo
+4. Agregar
+0. Salir
+Costo mensual total: $47000
+--- Refugio ---
+1. Listar
+2. Costo total
+3. Contar por tipo
+4. Agregar
+0. Salir
+Cantidad: 2
+--- Refugio ---
+1. Listar
+2. Costo total
+3. Contar por tipo
+4. Agregar
+0. Salir
+Chao

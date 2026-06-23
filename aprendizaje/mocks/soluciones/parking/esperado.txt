@@ -1,0 +1,7 @@
+=== Tickets ===
+Auto AA11 (3 h)
+Moto BB22 (5 h)
+Camion CC33 (2 h)
+Auto DD44 (1 h)
+Conteo -> Autos: 2, Motos: 1, Camiones: 1
+Recaudacion total: $16000.0
