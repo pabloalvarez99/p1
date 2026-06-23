@@ -1,0 +1,5 @@
+1,tiranosaurio,8000,5.5,30,norte,3
+2,triceratops,6000,3.0,25,sur,Helechos
+3,velociraptor,80,1.8,60,norte,200
+4,brachiosaurus,30000,12.0,15,sur,11.0
+5,tiranosaurio,9000,6.0,28,norte,2

@@ -44,6 +44,8 @@ En el banco (este nivel) van en UN archivo para compilar/correr directo.
 
 Cada uno trae guía paso a paso para recrearlo en Eclipse de cero (su `README.md`), compila/corre y da la salida exacta. Cualquier Prueba 2 es una variación de estos dos moldes.
 
+- `eclipse_jurassic/` — **EXAMEN REAL 2024 resuelto** (New Jurassic World): Visitor obligatorio, **I/O solo en App**, `List`, CSV con **coma**. El molde más fiel a la prueba. Ver `../../aprendizaje/examen-real-analisis.md`.
+
 ## Enunciados para construir tú
 
 1. Agrega un `TopSaldoVisitor` que encuentre el titular con mayor saldo (sin `instanceof`).
