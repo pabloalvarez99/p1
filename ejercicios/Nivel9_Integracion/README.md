@@ -38,7 +38,11 @@ data/      -> cuentas.txt, misiones.txt
 ```
 En el banco (este nivel) van en UN archivo para compilar/correr directo.
 
-**Versión real en paquetes (para Eclipse):** `eclipse_banco/` tiene el sistema del banco SEPARADO en `logica/` + `dominio/` + `App`, con guía paso a paso para recrearlo en Eclipse de cero (`eclipse_banco/README.md`). Compila/corre y da la misma salida. Úsalo como molde estructural de Prueba 2.
+**Versiones reales en paquetes (para Eclipse) — los DOS moldes de Prueba 2:**
+- `eclipse_banco/` — **2 patrones** (Factory + Visitor), separado en `logica/` + `dominio/` + `App`.
+- `eclipse_misiones/` — **3 patrones** (Factory + Strategy + Visitor), espejo de la Ayudantía 11 real.
+
+Cada uno trae guía paso a paso para recrearlo en Eclipse de cero (su `README.md`), compila/corre y da la salida exacta. Cualquier Prueba 2 es una variación de estos dos moldes.
 
 ## Enunciados para construir tú
 
