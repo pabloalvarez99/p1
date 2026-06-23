@@ -35,7 +35,7 @@ El enunciado dice "más **letras**", pero el ejemplo oficial empareja `XY12345` 
 ## Plan de preparación (hasta tu prueba)
 
 1. **Hoy:** estudia `eclipse_estacionamiento/` entero — entiende cada clase y por qué.
-2. **Recréalo de memoria** en Eclipse, de cero, sin mirar. Compila, corre, compara con la salida del README. Repite hasta <30 min.
+2. **Recréalo de memoria** en Eclipse, de cero, sin mirar. Compila, corre, compara con la salida del README. Repite hasta <30 min. Andamio de recall: **`esqueleto-recuperativo.md`** (las 14 clases con firmas y cuerpos en blanco, en orden de tipeo).
 3. **Dibuja su diagrama de clases en papel** — ya está resuelto en ASCII en **`diagrama-estacionamiento.md`** (cópialo a mano hasta memorizarlo). Incluye: Visitor (las 2 dependencias), herencia de Vehiculo, `SistemaBase`◁`Normal`/`Alternativo`, los 2 Factory.
 4. **Varía el dominio**: rehazlo cambiando "vehículos" por otra cosa (productos, animales) manteniendo las 4 mecánicas. Eso prueba que dominas el patrón, no el ejemplo. Mock listo: `mocks/mock-recuperativo-bodegas.md` (+ solución `eclipse_bodegas`).
 4b. **Practica agregar un tipo nuevo** (el enunciado lo pide): ver `extensibilidad-visitor.md` — qué tocar + el gotcha del `import` + el trade-off del Visitor.
