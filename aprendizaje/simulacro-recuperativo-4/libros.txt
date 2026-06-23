@@ -1,0 +1,4 @@
+L1,fisico,El Quijote,3
+L2,digital,Cien Anos,5
+L3,fisico,Rayuela,2
+L4,audiolibro,La Odisea,8
